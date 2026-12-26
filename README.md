@@ -1,6 +1,9 @@
 # Resia for macOS — Official Releases
 
-本仓库仅用于分发 Resia macOS 安装包与更新清单，不包含源码。
+本仓库用于分发 Resia macOS 安装包、更新清单与公开静态官网，不包含源码。
+
+- **在线官网与交互演示**：https://sqoder.github.io/resia-release/
+- **问题反馈与建议**：[GitHub Issues](https://github.com/sqoder/resia-release/issues)
 
 ## 系统要求
 - **芯片架构**：Apple Silicon（`arm64` / M1 及以上，暂不支持 Intel Mac）
