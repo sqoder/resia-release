@@ -1,0 +1,5 @@
+:HL["/resia-release/_next/static/chunks/2apnd-d-q-sgr.css","style"]
+:HL["/resia-release/assets/resia/brand/app-icon-64.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacy","h":96,"c":"$Q2"}]]
+0:{"b":"wV03tEUqo54o_wp_0rxnG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
